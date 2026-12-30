@@ -1,0 +1,28 @@
+[
+{"id":"might","branch":"Воин","tier":0,"name":"Сила","desc":"Урон в ближнем бою +10%","stats":{"melee":0.1},"max_rank":3,"requires":[],"kind":"minor","pos":[0,-112]},
+{"id":"vigor","branch":"Воин","tier":1,"name":"Живучесть","desc":"Здоровье +15","stats":{"max_hp":15},"max_rank":3,"requires":["might"],"kind":"minor","pos":[-88,-155]},
+{"id":"onslaught","branch":"Воин","tier":1,"name":"Натиск","desc":"Скорость атаки +6%","stats":{"atk_spd":0.06},"max_rank":3,"requires":["might"],"kind":"minor","pos":[88,-155]},
+{"id":"bastion","branch":"Воин","tier":2,"name":"Бастион","desc":"Броня +4","stats":{"armor":4},"max_rank":3,"requires":["vigor"],"kind":"minor","pos":[-144,-226]},
+{"id":"titan_grip","branch":"Воин","tier":2,"name":"Хватка титана","desc":"Двуручный меч даёт +6% к шансу крита. Урон в ближнем бою +8%","stats":{"cleave_crit":0.06,"melee":0.08},"max_rank":2,"requires":["onslaught"],"kind":"major","pos":[144,-226]},
+{"id":"iron_wall","branch":"Воин","tier":3,"name":"Железная стена","desc":"Блок +5%. Урон контратак при блоке и парировании +10%","stats":{"block":0.05,"counter_dmg":0.1},"max_rank":2,"requires":["bastion"],"kind":"major","pos":[-64,-278]},
+{"id":"vengeance","branch":"Воин","tier":3,"name":"Возмездие","desc":"Урон контратак +30%. Множитель крита +0,10","stats":{"counter_dmg":0.3,"crit_mult":0.1},"max_rank":2,"requires":["titan_grip","bastion"],"kind":"major","pos":[64,-278]},
+{"id":"juggernaut","branch":"Воин","tier":4,"name":"Джаггернаут","desc":"Здоровье +25%, броня +8, урон в ближнем бою +15%","stats":{"hp_pct":0.25,"armor":8,"melee":0.15},"max_rank":1,"requires":["iron_wall","vengeance"],"kind":"keystone","pos":[0,-340],"req_rank":2},
+
+{"id":"aim","branch":"Охотник","tier":0,"name":"Меткость","desc":"Урон луков +10%","stats":{"ranged":0.1},"max_rank":3,"requires":[],"kind":"minor","pos":[97,56]},
+{"id":"eye","branch":"Охотник","tier":1,"name":"Острый глаз","desc":"Шанс крита +4%","stats":{"crit":0.04},"max_rank":3,"requires":["aim"],"kind":"minor","pos":[178,1]},
+{"id":"nimble","branch":"Охотник","tier":1,"name":"Лёгкий шаг","desc":"Уклонение дешевле на 4 ед. выносливости","stats":{"dodge_cost":-4},"max_rank":3,"requires":["aim"],"kind":"minor","pos":[90,154]},
+{"id":"deadeye","branch":"Охотник","tier":2,"name":"Точный удар","desc":"Множитель крита +0,15","stats":{"crit_mult":0.15},"max_rank":3,"requires":["eye"],"kind":"minor","pos":[268,-12]},
+{"id":"windrunner","branch":"Охотник","tier":2,"name":"Бегущий по ветру","desc":"Скорость движения +6%","stats":{"move_spd":0.06},"max_rank":2,"requires":["nimble"],"kind":"major","pos":[124,238]},
+{"id":"piercer","branch":"Охотник","tier":3,"name":"Уязвимое место","desc":"Шанс крита +3%. Множитель крита +0,12","stats":{"crit":0.03,"crit_mult":0.12},"max_rank":2,"requires":["deadeye"],"kind":"major","pos":[273,84]},
+{"id":"rapid_draw","branch":"Охотник","tier":3,"name":"Быстрая натяжка","desc":"Скорость атаки +7%, урон луков +5%","stats":{"atk_spd":0.07,"ranged":0.05},"max_rank":2,"requires":["windrunner","deadeye"],"kind":"major","pos":[209,194]},
+{"id":"phantom_archer","branch":"Охотник","tier":4,"name":"Призрачный лучник","desc":"Шанс крита +12%, множитель крита +0,35, скорость движения +12%","stats":{"crit":0.12,"crit_mult":0.35,"move_spd":0.12},"max_rank":1,"requires":["piercer","rapid_draw"],"kind":"keystone","pos":[294,170],"req_rank":2},
+
+{"id":"sorcery","branch":"Маг","tier":0,"name":"Чары","desc":"Сила магии +10%","stats":{"magic":0.1},"max_rank":3,"requires":[],"kind":"minor","pos":[-97,56]},
+{"id":"reserve","branch":"Маг","tier":1,"name":"Запас маны","desc":"Мана +20","stats":{"max_mana":20},"max_rank":3,"requires":["sorcery"],"kind":"minor","pos":[-90,154]},
+{"id":"elements","branch":"Маг","tier":1,"name":"Власть стихий","desc":"Урон стихиями +8%","stats":{"elem_dmg":0.08},"max_rank":3,"requires":["sorcery"],"kind":"minor","pos":[-178,1]},
+{"id":"focus","branch":"Маг","tier":2,"name":"Сосредоточение","desc":"Восстановление маны +1,5 в секунду","stats":{"mana_regen":1.5},"max_rank":3,"requires":["reserve"],"kind":"minor","pos":[-124,238]},
+{"id":"quick_cast","branch":"Маг","tier":2,"name":"Быстрые чары","desc":"Скорость атаки +7%, сила магии +5%","stats":{"atk_spd":0.07,"magic":0.05},"max_rank":2,"requires":["elements"],"kind":"major","pos":[-268,-12]},
+{"id":"mana_shield","branch":"Маг","tier":3,"name":"Магический щит","desc":"Здоровье +20, броня +3","stats":{"max_hp":20,"armor":3},"max_rank":2,"requires":["focus"],"kind":"major","pos":[-209,194]},
+{"id":"frostfire","branch":"Маг","tier":3,"name":"Ледяное пламя","desc":"Вредные эффекты короче на 15%. Урон стихиями +6%","stats":{"status_resist":0.15,"elem_dmg":0.06},"max_rank":2,"requires":["quick_cast","focus"],"kind":"major","pos":[-273,84]},
+{"id":"archmage","branch":"Маг","tier":4,"name":"Архимаг","desc":"Сила магии +30%, мана +40, урон стихиями +25%","stats":{"magic":0.3,"max_mana":40,"elem_dmg":0.25},"max_rank":1,"requires":["mana_shield","frostfire"],"kind":"keystone","pos":[-294,170],"req_rank":2}
+]

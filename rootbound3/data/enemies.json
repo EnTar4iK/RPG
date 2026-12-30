@@ -1,0 +1,13 @@
+{
+"root_slime": {"xp":8,"name":"Корневой слизень","ai":"melee","hp":30,"speed":34,"damage":8,"radius":6,"aggro":7,"cd":1.0,"resist":{"magic":-0.3},"drops":[["slime_gel",1,2,0.85]]},
+"beetle": {"xp":10,"name":"Жук-бегун","ai":"fast","hp":26,"speed":62,"damage":10,"radius":6,"aggro":8,"cd":1.5,"resist":{"pierce":0.35,"blunt":-0.3},"drops":[["chitin",1,2,0.75]]},
+"spitter": {"xp":14,"name":"Плевун","ai":"ranged","hp":36,"speed":38,"damage":9,"radius":6,"aggro":9,"cd":2.0,"resist":{"pierce":-0.25},"drops":[["venom_sac",1,1,0.6],["fiber",1,3,0.6]]},
+"brute": {"xp":30,"name":"Корнелом","ai":"heavy","hp":130,"speed":27,"damage":24,"radius":7.5,"aggro":7,"cd":2.6,"resist":{"slash":0.25,"magic":-0.2},"drops":[["wood",3,6,1.0],["slime_gel",1,3,0.5],["iron_ore",1,3,0.4]]},
+"elite_beetle": {"xp":80,"name":"Панцирный вожак","ai":"fast","elite":true,"hp":230,"speed":54,"damage":18,"radius":7.5,"aggro":9,"cd":1.4,"resist":{"pierce":0.35,"blunt":-0.3},"drops":[["chitin",5,8,1.0],["crystal_shard",1,3,0.7],["chitin_ring",1,1,0.2]]},
+"root_guardian": {"xp":500,"name":"Сердцекорень, страж корней","ai":"boss","hp":1800,"speed":24,"damage":30,"radius":18,"aggro":30,"cd":1.0,"resist":{},"drops":[["root_heart",3,3,1.0],["crystal_shard",5,8,1.0],["root_crown",1,1,0.3]]},
+"crystal_golem": {"xp":45,"name":"Кристальный голем","ai":"heavy","hp":220,"speed":24,"damage":30,"radius":7.5,"aggro":7,"cd":2.8,"resist":{"slash":0.3,"pierce":0.3,"blunt":-0.35},"drops":[["stone",2,4,1.0],["crystal_shard",1,3,0.8],["silver_ore",1,2,0.4]]},
+"shard_spitter": {"xp":20,"name":"Осколочник","ai":"ranged","hp":48,"speed":40,"damage":14,"radius":6,"aggro":9,"cd":1.8,"resist":{"magic":0.3,"blunt":-0.25},"shot":{"kind":"bolt","speed":160,"dtype":"magic","status":{"kind":"slow","t":1.5}},"drops":[["crystal_shard",1,1,0.5],["tin_ore",1,2,0.35]]},
+"spore_burster": {"xp":16,"name":"Споровик","ai":"burst","hp":34,"speed":50,"damage":22,"radius":6,"aggro":8,"cd":1.0,"resist":{"magic":-0.2},"status":{"kind":"poison","dps":5,"t":4},"drops":[["spore_gland",1,2,0.7],["mushroom",1,2,0.5]]},
+"fungal_stalker": {"xp":22,"name":"Грибной сталкер","ai":"fast","hp":58,"speed":68,"damage":15,"radius":6,"aggro":9,"cd":1.4,"resist":{"slash":-0.2,"magic":0.2},"status":{"kind":"poison","dps":4,"t":3},"drops":[["fiber",1,3,0.7],["spore_gland",1,1,0.45],["chitin",1,2,0.3]]},
+"crystal_matriarch": {"xp":140,"name":"Кристальная матка","ai":"caster","elite":true,"hp":420,"speed":30,"damage":16,"radius":7.5,"aggro":10,"cd":2.4,"resist":{"magic":0.4,"pierce":0.2,"blunt":-0.3},"shot":{"kind":"bolt","speed":150,"dtype":"magic","status":{"kind":"slow","t":1.5}},"drops":[["crystal_core",1,1,1.0],["crystal_shard",3,6,1.0],["silver_ore",2,4,0.8],["crystal_focus",1,1,0.1]]}
+}

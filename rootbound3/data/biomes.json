@@ -1,0 +1,66 @@
+{
+"default": "forgotten_roots",
+"deep_start": 34,
+"sector_half": 0.95,
+"biomes": {
+ "forgotten_roots": {
+  "name": "Забытые корни",
+  "zone": "center",
+  "floors": {"base": "dirt", "high": "moss", "low": "roots"},
+  "walls": {"base": "stone", "high": "root_wall", "low": "dirt_wall"},
+  "decor": [["mushroom", 0.012], ["grass", 0.033], ["glowcap", 0.008]],
+  "ores": [
+   ["copper_ore", 14, 8, 22], ["copper_ore", 34, 20, 60], ["iron_ore", 30, 24, 60],
+   ["tin_ore", 16, 16, 44], ["crystal_ore", 8, 36, 60]
+  ],
+  "spawns": [
+   {"max_depth": 28, "table": [["root_slime", 0.6], ["beetle", 0.4]]},
+   {"max_depth": 42, "table": [["root_slime", 0.25], ["beetle", 0.3], ["spitter", 0.3], ["brute", 0.15]]},
+   {"max_depth": 999, "table": [["beetle", 0.25], ["spitter", 0.3], ["brute", 0.37], ["elite_beetle", 0.08, 3]]}
+  ]
+ },
+ "crystal_mines": {
+  "name": "Кристальные шахты",
+  "zone": "sector",
+  "side": 1,
+  "floors": {"base": "crystal_floor", "high": "crystal_floor", "low": "crystal_floor"},
+  "walls": {"base": "crystal_wall", "high": "stone", "low": "crystal_wall"},
+  "decor": [["glowcap", 0.01]],
+  "ores": [
+   ["crystal_ore", 16, 36, 62], ["silver_ore", 14, 36, 62], ["iron_ore", 8, 34, 62],
+   ["copper_ore", 6, 34, 62], ["obsidian_ore", 7, 46, 62]
+  ],
+  "spawns": [
+   {"max_depth": 999, "table": [["shard_spitter", 0.35], ["crystal_golem", 0.25], ["beetle", 0.2], ["brute", 0.12], ["crystal_matriarch", 0.08, 2]]}
+  ],
+  "loot_bonus": [["silver_bar", 2, 4], ["crystal_shard", 2, 5]]
+ },
+ "fungal_mire": {
+  "name": "Грибные топи",
+  "zone": "sector",
+  "side": -1,
+  "floors": {"base": "mycelium", "high": "mycelium", "low": "spore_bog"},
+  "walls": {"base": "mushroom_wall", "high": "dirt_wall", "low": "mushroom_wall"},
+  "decor": [["spore_pod", 0.02], ["mushroom", 0.03], ["glowcap", 0.015], ["grass", 0.02]],
+  "ores": [
+   ["tin_ore", 12, 34, 62], ["copper_ore", 12, 34, 62], ["iron_ore", 8, 34, 62],
+   ["silver_ore", 5, 40, 62], ["obsidian_ore", 5, 48, 62]
+  ],
+  "spawns": [
+   {"max_depth": 999, "table": [["spore_burster", 0.35], ["fungal_stalker", 0.3], ["root_slime", 0.15], ["spitter", 0.12], ["elite_beetle", 0.08, 3]]}
+  ],
+  "loot_bonus": [["spore_gland", 2, 5], ["bronze_bar", 2, 4]]
+ }
+},
+"loot_tiers": [
+ {"max_depth": 30, "rolls": 3, "pool": [["copper_bar", 3, 6], ["iron_bar", 2, 4], ["tin_bar", 2, 4], ["health_potion", 1, 2], ["arrow", 10, 20], ["torch", 4, 8], ["gel_amulet", 1, 1]]},
+ {"max_depth": 46, "rolls": 3, "pool": [["iron_bar", 3, 6], ["bronze_bar", 2, 5], ["copper_wire", 3, 6], ["gear", 1, 3], ["crystal_shard", 1, 3], ["health_potion", 2, 3], ["iron_arrow", 10, 20], ["chitin_ring", 1, 1]]},
+ {"max_depth": 999, "rolls": 4, "pool": [["steel_bar", 2, 4], ["silver_bar", 2, 4], ["gear", 2, 4], ["crystal_shard", 3, 6], ["circuit", 1, 2], ["greater_health_potion", 1, 2], ["crystal_arrow", 8, 16], ["silver_ring", 1, 1]]}
+],
+"structures": {
+ "secret_rooms": 12,
+ "start_chest": [["torch", 8], ["mushroom", 4], ["wood", 10], ["arrow", 20]],
+ "forge": {"count": 2, "min_depth": 26, "loot": [["bronze_bar", 3, 6], ["gear", 2, 4], ["steel_bar", 1, 3], ["iron_bar", 3, 5]]},
+ "geode": {"count": 1, "biome": "crystal_mines", "loot": [["crystal_core", 1, 1], ["crystal_shard", 6, 10], ["silver_bar", 3, 5], ["obsidian_ore", 2, 4]]}
+}
+}
